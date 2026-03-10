@@ -1,0 +1,31 @@
+.formContent {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.3s ease;
+}
+
+.stepContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.fieldSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: var(--border-subtle);
+  margin: var(--space-md) 0;
+}
+
+/* Placeholders for steps 2-4 */
+.placeholderCard {
+  text-align: center;
+  padding: var(--space-4xl) 0;
+  color: var(--text-secondary);
+}

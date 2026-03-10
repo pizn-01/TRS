@@ -1,0 +1,22 @@
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--radius-full);
+    background: var(--text-tertiary);
+    transition: all var(--transition-base);
+    flex-shrink: 0;
+}
+
+.active.gold {
+    background: var(--accent-gold);
+    box-shadow: 0 0 6px rgba(197, 160, 89, 0.4);
+    width: 10px;
+    height: 10px;
+}
+
+.active.green {
+    background: var(--accent-green);
+    box-shadow: 0 0 6px rgba(165, 214, 167, 0.4);
+    width: 10px;
+    height: 10px;
+}

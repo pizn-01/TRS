@@ -1,0 +1,36 @@
+.paymentBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-md);
+    width: 100%;
+    padding: var(--space-md);
+    background: var(--bg-card-inner);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.paymentBtn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--text-secondary);
+}
+
+.selected {
+    border-color: var(--accent-gold);
+    background: rgba(197, 160, 89, 0.1);
+    box-shadow: var(--shadow-glow-gold);
+    color: var(--accent-gold);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
+
+.label {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+}

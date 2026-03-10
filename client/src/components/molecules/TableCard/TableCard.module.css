@@ -1,0 +1,73 @@
+.card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    width: 100%;
+    padding: var(--space-md) var(--space-lg);
+    background: var(--bg-card-inner);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    text-align: left;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.card:hover {
+    border-color: var(--accent-green);
+    background: rgba(165, 214, 167, 0.05);
+}
+
+.selected {
+    border-color: var(--accent-green);
+    background: rgba(165, 214, 167, 0.08);
+    box-shadow: var(--shadow-glow-green);
+}
+
+.iconCol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-secondary);
+    flex-shrink: 0;
+}
+
+.selected .iconCol {
+    color: var(--accent-green);
+    background: rgba(165, 214, 167, 0.15);
+}
+
+.detailsCol {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    flex-grow: 1;
+}
+
+.headerRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.name {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+}
+
+.infoRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+}
+
+.dotSeparator {
+    color: var(--text-tertiary);
+    font-size: 8px;
+}

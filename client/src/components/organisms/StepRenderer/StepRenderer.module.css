@@ -1,0 +1,16 @@
+.transitionWrapper {
+    animation: fadeSlide var(--transition-base) ease-out;
+    width: 100%;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateX(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

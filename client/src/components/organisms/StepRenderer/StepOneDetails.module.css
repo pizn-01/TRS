@@ -1,0 +1,37 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    width: 100%;
+    animation: fadeIn var(--transition-base) ease-in-out;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.sectionTitle {
+    font-size: var(--font-size-base);
+    color: var(--text-primary);
+    font-weight: var(--font-weight-semibold);
+}
+
+.timeSection {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+
+.label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.divider {
+    height: 1px;
+    background: var(--border-subtle);
+    width: 100%;
+}

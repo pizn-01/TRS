@@ -1,0 +1,93 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    white-space: nowrap;
+    user-select: none;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ── Sizes ── */
+.sm {
+    padding: var(--space-sm) var(--space-lg);
+    font-size: var(--font-size-sm);
+    min-height: 32px;
+}
+
+.md {
+    padding: var(--space-md) var(--space-xl);
+    font-size: var(--font-size-base);
+    min-height: 40px;
+}
+
+.lg {
+    padding: var(--space-lg) var(--space-2xl);
+    font-size: var(--font-size-lg);
+    min-height: 48px;
+}
+
+/* ── Primary (Gold) ── */
+.primary {
+    background: var(--accent-gold);
+    color: var(--text-on-gold);
+    border-color: var(--accent-gold);
+    font-weight: var(--font-weight-semibold);
+    box-shadow: var(--shadow-button);
+}
+
+.primary:hover {
+    background: var(--accent-gold-hover);
+    border-color: var(--accent-gold-hover);
+    box-shadow: var(--shadow-glow-gold);
+    transform: translateY(-1px);
+}
+
+.primary:active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-button);
+}
+
+/* ── Secondary (Outlined) ── */
+.secondary {
+    background: transparent;
+    color: var(--text-primary);
+    border-color: var(--border-default);
+}
+
+.secondary:hover {
+    border-color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.secondary:active {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* ── Ghost ── */
+.ghost {
+    background: transparent;
+    color: var(--text-secondary);
+}
+
+.ghost:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* ── States ── */
+.fullWidth {
+    width: 100%;
+}
+
+.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+}

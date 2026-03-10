@@ -1,0 +1,45 @@
+.iconButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    background: var(--accent-green);
+    color: #0C140F;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.sm {
+    width: 28px;
+    height: 28px;
+}
+
+.md {
+    width: 34px;
+    height: 34px;
+}
+
+.iconInner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+.iconButton:hover {
+    background: var(--accent-green-hover);
+    box-shadow: var(--shadow-glow-green);
+    transform: scale(1.08);
+}
+
+.iconButton:active {
+    transform: scale(0.96);
+}
+
+.disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    pointer-events: none;
+}

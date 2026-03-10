@@ -1,0 +1,25 @@
+.cardWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: var(--space-2xl) var(--space-md);
+    /* Optional: faint gradient to add depth behind the card */
+    background: radial-gradient(circle at 50% 0%, rgba(165, 214, 167, 0.05), transparent 60%),
+        var(--bg-canvas);
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    padding: var(--space-3xl) var(--space-2xl);
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--border-subtle);
+    animation: scaleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}

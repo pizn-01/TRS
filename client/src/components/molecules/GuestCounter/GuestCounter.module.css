@@ -1,0 +1,83 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.sectionLabel {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: 0.02em;
+    align-self: flex-start;
+}
+
+.iconRow {
+    display: flex;
+    justify-content: center;
+}
+
+.personIcon {
+    color: var(--text-primary);
+}
+
+.counterRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xl);
+}
+
+.countDisplay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 44px;
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    background: transparent;
+}
+
+.countNumber {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+}
+
+.quickSelect {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.quickBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 36px;
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.quickBtn:hover {
+    border-color: var(--accent-green);
+    background: var(--accent-green-dim);
+}
+
+.activeQuick {
+    background: var(--accent-green);
+    color: #0C140F;
+    border-color: var(--accent-green);
+    font-weight: var(--font-weight-semibold);
+}
+
+.activeQuick:hover {
+    background: var(--accent-green-hover);
+}
